@@ -1,0 +1,17 @@
+{
+  "name": "growth-tools",
+  "owner": {
+    "name": "Hart Thetford",
+    "url": "https://github.com/hartticus"
+  },
+  "plugins": [
+    {
+      "name": "persona-coverage",
+      "source": {
+        "source": "github",
+        "repo": "hartticus/persona-coverage"
+      },
+      "description": "Persona × vehicle coverage matrix + gap analysis for DTC brands."
+    }
+  ]
+}

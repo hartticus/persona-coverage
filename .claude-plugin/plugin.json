@@ -1,0 +1,9 @@
+{
+  "name": "persona-coverage",
+  "description": "Build a persona × vehicle coverage matrix for a DTC brand and surface gaps in the creative portfolio. Mines voice-of-customer signal to derive JTBD personas, pulls Meta Ad Library corpora for the brand + competitive set, classifies creatives by vehicle, and produces a ranked top-10 gap analysis with brief seeds.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Hart Thetford",
+    "url": "https://github.com/hartticus"
+  }
+}
